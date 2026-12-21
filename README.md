@@ -1,4 +1,5 @@
 - @ruispinto
+- Python
 - Asp.Net, .Net Core, C#
 - Contact: ruispinto@gmail.com
 
